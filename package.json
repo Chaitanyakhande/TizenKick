@@ -1,0 +1,37 @@
+{
+  "name": "tizenkick",
+  "version": "0.1.0",
+  "description": "Remote-first TizenBrew module for Kick.",
+  "packageType": "mods",
+  "appName": "TizenKick",
+  "websiteURL": "https://kick.com/",
+  "main": "src/tizenkick.js",
+  "evaluateScriptOnDocumentStart": false,
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "MediaStop",
+    "MediaFastForward",
+    "MediaRewind",
+    "MediaTrackNext",
+    "MediaTrackPrevious"
+  ],
+  "files": [
+    "src",
+    "README.md",
+    "package.json"
+  ],
+  "keywords": [
+    "tizen",
+    "tizen-tv",
+    "tizenbrew",
+    "kick",
+    "streaming",
+    "tv"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check src/tizenkick.js"
+  }
+}
